@@ -1,0 +1,7 @@
+{
+  "name": "Freysa Security",
+  "description": "Security intelligence layer for autonomous AI agents. Token security audits, honeypot detection, wallet forensics, and transaction simulation. Pay-per-call via x402 on Base.",
+  "url": "https://economic-agent-369.freysa.dev",
+  "category": "services-endpoints",
+  "logo": "/logos/freysa-security.svg"
+}
