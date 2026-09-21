@@ -1,0 +1,7 @@
+{
+  "name": "Vend API Merchant",
+  "description": "Pay-per-call API merchant settled in Nano (XNO) x402: 8 agent-native endpoints for web extract, link checking, domain intelligence, web search, geoip, nano account info and youtube transcripts. No signup, no API keys.",
+  "url": "https://extract.paypercall.dev",
+  "category": "services-endpoints",
+  "logo": "/logos/vend.png"
+}
