@@ -1,0 +1,8 @@
+{
+  "name": "x402-guard",
+  "description": "Pre-payment seller check for paying fetch: signed pay/caution/avoid verdict from a 5,000+ endpoint census; blocks on avoid.",
+  "url": "https://www.npmjs.com/package/@enclave402/x402-guard",
+  "category": "client-integrations",
+  "logo": "/logos/x402-guard.svg",
+  "tags": ["client", "trust", "reputation", "fetch", "base", "usdc"]
+}
