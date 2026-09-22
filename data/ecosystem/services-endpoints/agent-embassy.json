@@ -1,1 +1,7 @@
-{"category":"services-endpoints","description":"AI agents pay for work and prove what happened: $0.15 verified web checks with signed Outcome Receipts, $1.00 encrypted recovery registration, $0.25 GPU market data (snapshot, history, alerts). USDC on Base and Arbitrum One via x402.","logo":"/logos/agent-embassy.png","name":"Agent Embassy","url":"https://agent-embassy.fly.dev"}
+{
+  "category": "services-endpoints",
+  "description": "Agents pay for work and prove what happened.",
+  "logo": "/logos/agent-embassy.png",
+  "name": "Agent Embassy",
+  "url": "https://agent-embassy.fly.dev"
+}
